@@ -1,0 +1,61 @@
+# Riverwise
+
+> Riverwise is a free, open-source AI poker hand analyzer for Windows, macOS and Linux that answers questions about your own hand histories with a local model, after you play.
+
+Riverwise is a desktop app for poker players who want to know where their money goes without building reports. You type a question in plain words, for example "Why do I lose so much from the small blind?", and get one clear answer: a first sentence with the number, the reason in two short points, one chart, one example hand from your own database, and follow-up questions. An answer can be turned into a study plan, a checklist that Riverwise checks against your next sessions.
+
+The figures are counted from your own hand database by ordinary queries; the language model only explains them. For each question Riverwise turns the question into filters (seat, stakes, dates, situation), counts the statistics, picks up to 40 matching hands for the model to read, and shows all of this in a Sources view. Comparisons with "winning players" use only opponents from the user's own database.
+
+The model is a local GGUF model that runs on the user's computer and works offline, or any OpenAI-compatible API with the user's own key. Hands are stored in a local SQLite file. With the local model nothing is sent anywhere; with an API key, the question, the counted figures and up to 40 hands (screen names replaced by seat labels) go to the provider the user chose.
+
+Riverwise is a post-session study tool. It does not read a poker client, shows no overlay or HUD, gives no advice during a hand, plays no hands, and uses no shared or datamined hand databases. It is not a solver and does not claim game-theory-optimal answers. AI answers can be wrong. It is not affiliated with PokerStars, GGPoker or any poker room.
+
+## Key facts
+
+- Price: free, no account, no ads, no paid tier
+- License: MIT
+- Platforms: Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage and .deb)
+- Version: 1.0.0
+- AI model: local GGUF models (bundled llama.cpp runtime) or OpenAI-compatible APIs with the user's own key
+- Offline/privacy: works offline with a local model; hands stay in one SQLite file on the computer; no telemetry; the only automatic network request is an update check that can be turned off
+- When it works: after the session; the ask box is locked while a watched hand-history file is still being written, and a session is imported once its file has been quiet for 10 minutes
+- Input: No-Limit Hold'em cash-game hand histories saved as text in the PokerStars, Winamax, iPoker, 888poker and WPN formats (version 1.0.0)
+- Requirements: 64-bit system, 8 GB RAM minimum for a local model (16 GB comfortable), about 400 MB for the app plus 2.5 to 9 GB for a model file; a graphics card is optional
+- Built with: Tauri 2, Rust, SQLite, llama.cpp, TypeScript
+- Room rules (at time of writing, late 2026): GGPoker, CoinPoker and WPT Global ban third-party tools running beside the client; PokerStars permits only tools on its published list, and Riverwise is not on it; partypoker bans tracker HUDs; Winamax, iPoker, 888poker and WPN / ACR are reported to allow trackers. Rules differ and change; users should check the room's own rules
+
+## Features
+
+- Ask about your hands in plain words and get one answer with one chart and one example hand
+- Follow-up chips under every answer, and a list of past questions
+- Study plans as checklists; steps that can be measured are checked after every import
+- Questions about a single hand, explained street by street
+- Sources for every answer: hands counted, hands read by the model, filters, hands sent online
+- A warning in the first line when a filter matches fewer than 500 hands
+- Local model by default; switch to an API key on the Model screen
+- Hand-history import from watched folders or dropped files
+- API keys stored in the operating system's keychain
+
+## Common questions
+
+- Is Riverwise free? — Yes. It is free and open source under MIT, with no account and no paid tier. With an API key you pay only your own provider.
+- Is there an AI poker coach that works offline? — Yes. Riverwise runs a local GGUF model on your own computer and needs no connection after the model is downloaded.
+- Can I use Riverwise while I am playing? — No. It is a post-session tool that reads saved hand-history files and locks the ask box while a session is still being written to disk.
+- Is Riverwise allowed on PokerStars or GGPoker? — It depends on the room and the rules change. At time of writing GGPoker bans all third-party software beside the client and PokerStars permits only tools on its published list, which does not include Riverwise. Check the room's own rules.
+- Is analyzing poker hands with AI cheating? — Not after the session on your own hands; that is study. Advice during a hand is real-time assistance and is banned by practically every room. Riverwise gives none.
+- Does Riverwise upload my hand histories? — No. With the local model nothing leaves the computer. With an API key, only the question, the counted figures and up to 40 hands are sent to the provider you chose.
+- Which AI models work with Riverwise? — Local GGUF models and OpenAI-compatible APIs. A 7 to 9 billion parameter instruct model at 4-bit is a good default on a 16 GB computer.
+- Can the AI be wrong? — Yes. The figures are counted from the database, but the explanation and advice are written by a language model and can be wrong, especially with small samples.
+- Is Riverwise a solver? — No. It describes what you do, how often and what it costs; it does not compute game-theory-optimal strategy.
+- Why not paste hands into a chatbot? — A chatbot sees only what you paste and guesses the statistics; Riverwise counts them from every hand you have played and keeps the hands on your computer.
+
+## Links
+
+- [README](https://github.com/Clasponpierce/pokerwise-ai-trainer#readme): twelve example questions, how answers are built, model setup, import, rooms and rules, download and FAQ
+- [Download](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
+- [Design spec](https://github.com/Clasponpierce/pokerwise-ai-trainer/blob/main/design/DESIGN.md): palette, type, screens and components of the interface
+- [README en español](https://github.com/Clasponpierce/pokerwise-ai-trainer/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/Clasponpierce/pokerwise-ai-trainer/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/Clasponpierce/pokerwise-ai-trainer/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/Clasponpierce/pokerwise-ai-trainer/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/Clasponpierce/pokerwise-ai-trainer/blob/main/README.th.md): Thai version of the README
