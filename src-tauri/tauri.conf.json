@@ -1,0 +1,25 @@
+{
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devPath": "http://localhost:1420",
+    "distDir": "../dist"
+  },
+  "package": {
+    "productName": "Riverwise",
+    "version": "1.2.4"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": false
+    },
+    "windows": [],
+    "security": {
+      "csp": null
+    },
+    "bundle": {
+      "active": true,
+      "targets": "all"
+    }
+  }
+}
