@@ -1,0 +1,112 @@
+{
+  "_comment": "Run from the repo root: python design/render.py .   One job: python design/render.py . shot-ask   (run python design/marketing/gen_banner.py first if the banner changed).",
+  "jobs": [
+    {
+      "name": "shot-ask",
+      "type": "png",
+      "src": "design/app.html#screen=ask",
+      "out": "assets/screenshots/ai-poker-coach-ask-your-hands.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-plan",
+      "type": "png",
+      "src": "design/app.html#screen=plan",
+      "out": "assets/screenshots/ai-poker-study-plan-checklist.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-hand",
+      "type": "png",
+      "src": "design/app.html#screen=hand",
+      "out": "assets/screenshots/ai-poker-hand-analyzer-one-hand.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-sources",
+      "type": "png",
+      "src": "design/app.html#screen=sources",
+      "out": "assets/screenshots/ai-poker-answer-sources-hands-used.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-import",
+      "type": "png",
+      "src": "design/app.html#screen=import",
+      "out": "assets/screenshots/poker-hand-history-import.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-model",
+      "type": "png",
+      "src": "design/app.html#screen=model",
+      "out": "assets/screenshots/local-llm-poker-model-or-api-key.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "gif-ask",
+      "type": "gif",
+      "src": "design/app.html#screen=ask&demo=ask",
+      "out": "assets/gifs/ai-poker-coach-ask-question.gif",
+      "w": 1280,
+      "h": 800,
+      "dur": 7000,
+      "fps": 15,
+      "out_w": 960
+    },
+    {
+      "name": "gif-plan",
+      "type": "gif",
+      "src": "design/app.html#screen=ask&demo=plan",
+      "out": "assets/gifs/ai-poker-study-plan.gif",
+      "w": 1280,
+      "h": 800,
+      "dur": 7000,
+      "fps": 15,
+      "out_w": 960
+    },
+    {
+      "name": "gif-model",
+      "type": "gif",
+      "src": "design/app.html#screen=model&demo=model",
+      "out": "assets/gifs/local-llm-or-api-key-switch.gif",
+      "w": 1280,
+      "h": 800,
+      "dur": 5000,
+      "fps": 15,
+      "out_w": 960
+    },
+    {
+      "name": "banner-png",
+      "type": "png",
+      "src": "design/marketing/banner.html",
+      "out": "assets/banner.png",
+      "w": 1280,
+      "h": 400,
+      "scale": 2,
+      "t": 9000,
+      "dur": 10000
+    },
+    {
+      "name": "social",
+      "type": "png",
+      "src": "design/marketing/social.html",
+      "out": "assets/social-preview.png",
+      "w": 1280,
+      "h": 640,
+      "scale": 1
+    }
+  ]
+}

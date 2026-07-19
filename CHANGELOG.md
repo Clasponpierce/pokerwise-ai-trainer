@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to Riverwise are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-11-27
+
+### Added
+- Ask screen: a question in plain words, one answer with a first sentence, two reasons, one chart and one example hand from your own database.
+- Follow-up chips under every answer and a list of past questions in the left rail.
+- Study plans: an answer as a checklist with progress; steps that can be measured are checked after every import.
+- Questions about a single hand, explained street by street, with the cost of the line as played.
+- Sources for every answer: hands counted, hands read by the model, filters applied, hands sent online.
+- A sample-size warning in the first line of an answer when a filter matches fewer than 500 hands.
+- Figures counted by database queries; the language model only writes the explanation. Up to 40 hands are passed to the model per question.
+- Local GGUF models through a bundled llama.cpp runtime, working offline, with a one-click starter model download.
+- OpenAI-compatible APIs with your own key; the key is stored in the operating system's keychain and screen names are replaced by seat labels before anything is sent.
+- Hand-history import from watched folders and dropped files: No-Limit Hold'em cash games in the PokerStars, Winamax, iPoker, 888poker and WPN text formats.
+- Post-session only: the ask box is locked while a watched hand-history file is still being written, and a session is imported once its file has been quiet for 10 minutes. No client reading, no overlay, no advice during a hand.
+- Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb.
+
+[Unreleased]: https://github.com/Clasponpierce/pokerwise-ai-trainer/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/tag/v1.0.0

@@ -1,0 +1,56 @@
+name: Bug report
+description: Something is not working in Riverwise
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/Clasponpierce/pokerwise-ai-trainer/issues) first.
+        Remove or replace screen names before you attach hands. Never post an API key.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Imported a session of 412 hands  2. Asked 'Why do I lose from the small blind?'  3. The answer says 6,120 hands but Sources shows 5,980"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Hand-history import, A figure in an answer is wrong, The advice in an answer is wrong, Study plan, Single-hand question, Sources, Local model, API key mode, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Riverwise version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Local model file name and size, or "API" with the model name. No keys.
+      placeholder: "local, 8B 4-bit GGUF, 4.9 GB"
+  - type: input
+    id: hands
+    attributes:
+      label: Hand histories
+      description: Room, game and stakes of the hands involved.
+      placeholder: "PokerStars, NL50 six-max cash"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Question, answer and Sources
+      description: Paste the question, the first lines of the answer and what the Sources view showed.
+      render: shell

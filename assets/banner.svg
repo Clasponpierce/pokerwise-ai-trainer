@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif">
+  <title id="t">Riverwise — free AI poker coach that answers questions about your own hand histories</title>
+  <desc id="d">A question is asked: why do I lose so much from the small blind? Riverwise answers from the player's own hand database: your small blind loses 38 bb per 100 hands, with three bars showing where the losses come from.</desc>
+  <style>
+    .bub{animation:bub 10s linear infinite}@keyframes bub{0%,7%{opacity:1}11%,15%{opacity:0}19%,100%{opacity:1}}
+    .av{animation:av 10s linear infinite}@keyframes av{0%,7%{opacity:1}11%,21%{opacity:0}24%,100%{opacity:1}}
+    .dots{animation:dots 10s linear infinite}@keyframes dots{0%,21%{opacity:0}23%,30%{opacity:1}32%,100%{opacity:0}}
+    .d0{animation:d0 .9s linear infinite}@keyframes d0{0%,100%{fill-opacity:.3}10%,30%{fill-opacity:1}}
+    .d1{animation:d1 .9s linear infinite}@keyframes d1{0%,100%{fill-opacity:.3}40%,60%{fill-opacity:1}}
+    .d2{animation:d2 .9s linear infinite}@keyframes d2{0%,100%{fill-opacity:.3}70%,90%{fill-opacity:1}}
+    .c0{animation:c0 10s linear infinite}@keyframes c0{0%,7%{fill-opacity:1}11%,32%{fill-opacity:0}35%,100%{fill-opacity:1}}
+    .c1{animation:c1 10s linear infinite}@keyframes c1{0%,7%{fill-opacity:1}11%,34.5%{fill-opacity:0}37.5%,100%{fill-opacity:1}}
+    .c2{animation:c2 10s linear infinite}@keyframes c2{0%,7%{fill-opacity:1}11%,37%{fill-opacity:0}40%,100%{fill-opacity:1}}
+    .c3{animation:c3 10s linear infinite}@keyframes c3{0%,7%{fill-opacity:1}11%,39.5%{fill-opacity:0}42.5%,100%{fill-opacity:1}}
+    .c4{animation:c4 10s linear infinite}@keyframes c4{0%,7%{fill-opacity:1}11%,42%{fill-opacity:0}45%,100%{fill-opacity:1}}
+    .sub{animation:sub 10s linear infinite}@keyframes sub{0%,7%{opacity:1}11%,45%{opacity:0}49%,100%{opacity:1}}
+    .bl0{animation:bl0 10s linear infinite}@keyframes bl0{0%,7%{opacity:1}11%,51%{opacity:0}54%,100%{opacity:1}}
+    .bf0{transform-box:view-box;transform-origin:124px 0;animation:bf0 10s ease-in-out infinite}@keyframes bf0{0%,7%{transform:scaleX(1);opacity:1}11%{transform:scaleX(1);opacity:0}12%{transform:scaleX(0);opacity:0}13%,54%{transform:scaleX(0);opacity:1}62%,100%{transform:scaleX(1);opacity:1}}
+    .bv0{animation:bv0 10s linear infinite}@keyframes bv0{0%,7%{opacity:1}11%,60%{opacity:0}63%,100%{opacity:1}}
+    .bl1{animation:bl1 10s linear infinite}@keyframes bl1{0%,7%{opacity:1}11%,52.5%{opacity:0}55.5%,100%{opacity:1}}
+    .bf1{transform-box:view-box;transform-origin:500.5px 0;animation:bf1 10s ease-in-out infinite}@keyframes bf1{0%,7%{transform:scaleX(1);opacity:1}11%{transform:scaleX(1);opacity:0}12%{transform:scaleX(0);opacity:0}13%,57%{transform:scaleX(0);opacity:1}65%,100%{transform:scaleX(1);opacity:1}}
+    .bv1{animation:bv1 10s linear infinite}@keyframes bv1{0%,7%{opacity:1}11%,63%{opacity:0}66%,100%{opacity:1}}
+    .bl2{animation:bl2 10s linear infinite}@keyframes bl2{0%,7%{opacity:1}11%,54%{opacity:0}57%,100%{opacity:1}}
+    .bf2{transform-box:view-box;transform-origin:877px 0;animation:bf2 10s ease-in-out infinite}@keyframes bf2{0%,7%{transform:scaleX(1);opacity:1}11%{transform:scaleX(1);opacity:0}12%{transform:scaleX(0);opacity:0}13%,60%{transform:scaleX(0);opacity:1}68%,100%{transform:scaleX(1);opacity:1}}
+    .bv2{animation:bv2 10s linear infinite}@keyframes bv2{0%,7%{opacity:1}11%,66%{opacity:0}69%,100%{opacity:1}}
+  </style>
+  <rect width="1280" height="400" fill="#0a0e15"/>
+
+  <!-- brand -->
+  <g transform="translate(64 30) scale(1.3333)" fill="none" stroke="#7dd3fc" stroke-width="2">
+    <rect x="1" y="1" width="22" height="22" rx="7"/>
+    <path d="M6 15c2.2-2.4 4-2.4 6 0s3.8 2.4 6 0" stroke-linecap="round"/>
+    <circle cx="12" cy="8.5" r="1.8" fill="#7dd3fc" stroke="none"/>
+  </g>
+  <text x="108" y="55" font-size="24" font-weight="700" fill="#e8eef6" letter-spacing="-.2">Riverwise</text>
+  <text x="1216" y="54" font-size="18" fill="#9eabbd" text-anchor="end"><tspan font-weight="600" fill="#e8eef6">Free AI poker coach</tspan> for your own hand histories</text>
+
+  <!-- the question -->
+  <g class="bub">
+    <path d="M786 90H1200a16 16 0 0 1 16 16V134a4 4 0 0 1-4 4H786a16 16 0 0 1-16-16V106a16 16 0 0 1 16-16z" fill="#162030" stroke="#28354a"/>
+    <text x="993" y="120.5" font-size="19" fill="#e8eef6" text-anchor="middle">Why do I lose so much from the small blind?</text>
+  </g>
+
+  <!-- the answer -->
+  <g class="av">
+    <rect x="64.5" y="170.5" width="41" height="41" rx="11.5" fill="#13283a" stroke="#23435a"/>
+    <path d="M74.5 195.5c3.5-3.9 7-3.9 10.5 0s7 3.9 10.5 0" fill="none" stroke="#7dd3fc" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="85" cy="184" r="3.3" fill="#7dd3fc"/>
+  </g>
+  <g class="dots" fill="#7dd3fc"><circle class="d0" cx="130" cy="191" r="4"/><circle class="d1" cx="146" cy="191" r="4"/><circle class="d2" cx="162" cy="191" r="4"/></g>
+  <text x="124" y="207" font-size="48" font-weight="500" letter-spacing="-.5"><tspan class="c0" fill="#e8eef6">Your small blind</tspan><tspan class="c1" fill="#e8eef6"> loses </tspan><tspan class="c2" fill="#7dd3fc">38 bb per</tspan><tspan class="c3" fill="#7dd3fc"> 100 hands</tspan><tspan class="c4" fill="#e8eef6">.</tspan></text>
+  <text class="sub" x="124" y="248" font-size="21" fill="#9eabbd">Winning players at your stakes lose about 22. Two habits make the difference.</text>
+
+  <!-- where the losses come from -->
+  <g class="bl0"><text x="124" y="298" font-size="17" fill="#9eabbd">Limped pots</text><rect x="124" y="312" width="339" height="12" rx="4" fill="#1a2433"/></g>
+  <rect class="bf0" x="124" y="312" width="339" height="12" rx="4" fill="#7dd3fc"/>
+  <text class="bv0" x="463" y="298" font-size="19" font-weight="600" fill="#e8eef6" text-anchor="end">−14</text>
+  <g class="bl1"><text x="500.5" y="298" font-size="17" fill="#9eabbd">Folding to re-raises</text><rect x="500.5" y="312" width="339" height="12" rx="4" fill="#1a2433"/></g>
+  <rect class="bf1" x="500.5" y="312" width="266.4" height="12" rx="4" fill="#7dd3fc"/>
+  <text class="bv1" x="839.5" y="298" font-size="19" font-weight="600" fill="#e8eef6" text-anchor="end">−11</text>
+  <g class="bl2"><text x="877" y="298" font-size="17" fill="#9eabbd">Everything else</text><rect x="877" y="312" width="339" height="12" rx="4" fill="#1a2433"/></g>
+  <rect class="bf2" x="877" y="312" width="314.8" height="12" rx="4" fill="#46566d"/>
+  <text class="bv2" x="1216" y="298" font-size="19" font-weight="600" fill="#e8eef6" text-anchor="end">−13</text>
+
+  <text x="124" y="368" font-size="15" fill="#5f6d82">AI can be wrong. Numbers come from your own hand database. Local model, offline, after you play.</text>
+</svg>
