@@ -446,3 +446,7 @@ Poker for real money is for adults: 18+, or the legal age where you live. Decide
 <sub>If Riverwise helped you find a leak, a star on the repo helps other players find it.</sub>
 
 <sub><b>Keywords:</b> AI poker coach, free AI poker coach, AI poker hand analyzer, analyze poker hands with AI, poker hand history analysis, local LLM poker, GGUF poker assistant, offline poker coach, poker leak finder, poker study plan, post-session poker review, No-Limit Hold'em cash games, open-source poker software for Windows, macOS and Linux.</sub>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
