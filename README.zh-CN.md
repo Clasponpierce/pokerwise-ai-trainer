@@ -12,7 +12,6 @@ Riverwise 是一款免费开源的 AI 德州扑克手牌分析工具，支持 Wi
 
 <p>
 <a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest"><img src="https://img.shields.io/github/v/release/Clasponpierce/pokerwise-ai-trainer?style=flat-square&labelColor=111824&color=7dd3fc&label=release" alt="Riverwise 最新版本" height="20"></a>
-<a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases"><img src="https://img.shields.io/github/downloads/Clasponpierce/pokerwise-ai-trainer/total?style=flat-square&labelColor=111824&color=28354a&label=downloads" alt="Riverwise 总下载量" height="20"></a>
 <a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/stargazers"><img src="https://img.shields.io/github/stars/Clasponpierce/pokerwise-ai-trainer?style=flat-square&labelColor=111824&color=28354a" alt="Riverwise 的 GitHub 星标数" height="20"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-28354a?style=flat-square&labelColor=111824" alt="MIT 许可证" height="20"></a>
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-28354a?style=flat-square&labelColor=111824" alt="支持 Windows、macOS 和 Linux" height="20">
