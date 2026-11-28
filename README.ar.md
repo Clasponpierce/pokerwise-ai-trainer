@@ -427,7 +427,7 @@ Riverwise أداة دراسة لما بعد الجلسة. لا يقرأ نافذ
 <a id="contributing"></a>
 ## المساهمة
 
-نرحّب بتقارير الأخطاء، ومحلّلات سجلات الأيدي، وتحسينات الـ prompts، والترجمات. اقرأ [CONTRIBUTING.md](CONTRIBUTING.md) أولًا؛ وتقارير الأمان تمر عبر [SECURITY.md](SECURITY.md). التغييرات مدرجة في [CHANGELOG.md](CHANGELOG.md)، ومواصفات الواجهة في [design/DESIGN.md](design/DESIGN.md).
+نرحّب بتقارير الأخطاء، ومحلّلات سجلات الأيدي، وتحسينات الـ prompts، والترجمات. اقرأ [CONTRIBUTING.md](CONTRIBUTING.md) أولًا؛ وتقارير الأمان تمر عبر [SECURITY.md](SECURITY.md). التغييرات مدرجة في [CHANGELOG.md](CHANGELOG.md)، ومواصفات الواجهة في the design notes.
 
 <a id="licence"></a>
 ## الرخصة وإخلاء المسؤولية

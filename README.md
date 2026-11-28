@@ -427,7 +427,7 @@ You can, for one hand. A chatbot sees only what you paste and has to guess at yo
 <a id="contributing"></a>
 ## Contributing
 
-Bug reports, hand-history parsers, prompt improvements and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; security reports go through [SECURITY.md](SECURITY.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md), and the interface spec is in [design/DESIGN.md](design/DESIGN.md).
+Bug reports, hand-history parsers, prompt improvements and translations are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first; security reports go through [SECURITY.md](SECURITY.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md), and the interface spec is in the design notes.
 
 <a id="licence"></a>
 ## Licence and disclaimers

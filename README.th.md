@@ -427,7 +427,7 @@ Riverwise ใช้ได้กับโมเดล GGUF ในเครื่�
 <a id="contributing"></a>
 ## ร่วมพัฒนา
 
-ยินดีรับรายงานบั๊ก ตัวแปลง hand history การปรับปรุงพรอมต์ และงานแปล อ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ก่อน ส่วนรายงานด้านความปลอดภัยให้ส่งตาม [SECURITY.md](SECURITY.md) การเปลี่ยนแปลงต่าง ๆ อยู่ใน [CHANGELOG.md](CHANGELOG.md) และสเปกหน้าตาโปรแกรมอยู่ใน [design/DESIGN.md](design/DESIGN.md)
+ยินดีรับรายงานบั๊ก ตัวแปลง hand history การปรับปรุงพรอมต์ และงานแปล อ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ก่อน ส่วนรายงานด้านความปลอดภัยให้ส่งตาม [SECURITY.md](SECURITY.md) การเปลี่ยนแปลงต่าง ๆ อยู่ใน [CHANGELOG.md](CHANGELOG.md) และสเปกหน้าตาโปรแกรมอยู่ใน the design notes
 
 <a id="licence"></a>
 ## สัญญาอนุญาตและข้อสงวนสิทธิ์

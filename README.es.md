@@ -427,7 +427,7 @@ Puedes, para una mano. Un chatbot solo ve lo que pegas y tiene que adivinar tus 
 <a id="contributing"></a>
 ## Contribuir
 
-Los reportes de errores, parsers de historiales de manos, mejoras de prompts y traducciones son bienvenidos. Lee primero [CONTRIBUTING.md](CONTRIBUTING.md); los reportes de seguridad van por [SECURITY.md](SECURITY.md). Los cambios están en [CHANGELOG.md](CHANGELOG.md), y la especificación de la interfaz en [design/DESIGN.md](design/DESIGN.md).
+Los reportes de errores, parsers de historiales de manos, mejoras de prompts y traducciones son bienvenidos. Lee primero [CONTRIBUTING.md](CONTRIBUTING.md); los reportes de seguridad van por [SECURITY.md](SECURITY.md). Los cambios están en [CHANGELOG.md](CHANGELOG.md), y la especificación de la interfaz en the design notes.
 
 <a id="licence"></a>
 ## Licencia y avisos legales

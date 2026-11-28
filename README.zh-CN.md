@@ -427,7 +427,7 @@ Riverwise 支持本地 GGUF 模型和 OpenAI 兼容的 API。本地使用时，�
 <a id="contributing"></a>
 ## 参与贡献
 
-欢迎提交 Bug 报告、手牌记录解析器、提示词改进和翻译。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；安全问题请通过 [SECURITY.md](SECURITY.md) 报告。变更记录见 [CHANGELOG.md](CHANGELOG.md)，界面规范见 [design/DESIGN.md](design/DESIGN.md)。
+欢迎提交 Bug 报告、手牌记录解析器、提示词改进和翻译。请先阅读 [CONTRIBUTING.md](CONTRIBUTING.md)；安全问题请通过 [SECURITY.md](SECURITY.md) 报告。变更记录见 [CHANGELOG.md](CHANGELOG.md)，界面规范见 the design notes。
 
 <a id="licence"></a>
 ## 许可证与免责声明

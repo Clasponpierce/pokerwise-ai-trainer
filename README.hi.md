@@ -427,7 +427,7 @@ Riverwise लोकल GGUF models और OpenAI-compatible APIs के सा�
 <a id="contributing"></a>
 ## योगदान करें
 
-बग रिपोर्ट, हैंड हिस्ट्री parsers, prompt में सुधार और अनुवाद, सबका स्वागत है। पहले [CONTRIBUTING.md](CONTRIBUTING.md) पढ़ें; security रिपोर्ट [SECURITY.md](SECURITY.md) के ज़रिए भेजें। बदलाव [CHANGELOG.md](CHANGELOG.md) में दर्ज हैं, और इंटरफ़ेस की spec [design/DESIGN.md](design/DESIGN.md) में है।
+बग रिपोर्ट, हैंड हिस्ट्री parsers, prompt में सुधार और अनुवाद, सबका स्वागत है। पहले [CONTRIBUTING.md](CONTRIBUTING.md) पढ़ें; security रिपोर्ट [SECURITY.md](SECURITY.md) के ज़रिए भेजें। बदलाव [CHANGELOG.md](CHANGELOG.md) में दर्ज हैं, और इंटरफ़ेस की spec the design notes में है।
 
 <a id="licence"></a>
 ## लाइसेंस और डिस्क्लेमर
