@@ -47,7 +47,7 @@ You type a question the way you would ask a coach. Riverwise counts the answer f
 | **When it works** | After you play. It reads saved hand-history files, never a poker client, and locks the ask box while a session is still being written to disk |
 | **What you get** | One clear answer with one chart and one example hand, follow-up questions, a study plan as a checklist, the sources of every answer |
 | **Honest limits** | AI can be wrong. Riverwise is not a solver, and its figures are only as good as your sample |
-| **Version** | 1.0.0 |
+| **Version** | 1.3.0 |
 
 <a id="contents"></a>
 ## Contents
