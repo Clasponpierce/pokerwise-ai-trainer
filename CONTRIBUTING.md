@@ -37,7 +37,7 @@ A small demo database with invented hands is created on first run, so you can wo
 - Figures are always counted by queries. A change that lets the model produce a number the database could have counted will be sent back.
 - Prompt changes come with before and after answers for the same three questions on the demo database.
 - No new network requests without discussion. With the local model Riverwise sends nothing; the only automatic request is the update check.
-- UI changes follow `design notes`: SF Pro with the system stack as fallback, one flat accent `#7dd3fc`, flat fills only, no blurred shadows, no emoji in the UI. Re-render the screenshots with `python design/render.py .`
+- UI changes follow `design notes`: SF Pro with the system stack as fallback, one flat accent `#7dd3fc`, flat fills only, no blurred shadows, no emoji in the UI. Re-render the screenshots with `re-render the screenshots`
 - Update `CHANGELOG.md` under **Unreleased**.
 
 ## Translations
