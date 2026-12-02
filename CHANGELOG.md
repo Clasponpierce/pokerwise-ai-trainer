@@ -5,6 +5,18 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-02
+
+### Added
+- Leak report gains a position filter, so the small blind deep dive can be isolated
+- Drill builder can pin a single leak into a ten-hand set
+
+### Fixed
+- GGPoker hand import with table names longer than 40 characters
+
+**Windows 10/11, macOS, Linux. MIT license.**
+
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
