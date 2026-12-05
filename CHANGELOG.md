@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.4.1 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Training drill keeps your streak after a wrong answer review
+- Hand history import handles new room export format
+
 ## [1.4.0] - 2026-12-02
 
 ### Added

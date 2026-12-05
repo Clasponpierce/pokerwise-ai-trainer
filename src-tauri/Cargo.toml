@@ -1,6 +1,6 @@
 [package]
 name = "riverwise"
-version = "1.4.0"
+version = "1.4.1"
 description = "Riverwise"
 authors = ["Clasponpierce"]
 license = "MIT"
