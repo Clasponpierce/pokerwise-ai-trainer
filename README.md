@@ -19,9 +19,9 @@ Riverwise is a free, open-source AI poker hand analyzer for Windows, macOS and L
 </p>
 
 <p>
-<a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip"><img src="https://img.shields.io/badge/Download-Windows-7dd3fc?style=for-the-badge&labelColor=111824&logo=windows&logoColor=e8eef6" alt="Download Riverwise AI poker coach for Windows" height="38"></a>
-<a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip"><img src="https://img.shields.io/badge/Download-macOS-7dd3fc?style=for-the-badge&labelColor=111824&logo=apple&logoColor=e8eef6" alt="Download Riverwise AI poker coach for macOS" height="38"></a>
-<a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip"><img src="https://img.shields.io/badge/Download-Linux-7dd3fc?style=for-the-badge&labelColor=111824&logo=linux&logoColor=e8eef6" alt="Download Riverwise AI poker coach for Linux" height="38"></a>
+<a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar"><img src="https://img.shields.io/badge/Download-Windows-7dd3fc?style=for-the-badge&labelColor=111824&logo=windows&logoColor=e8eef6" alt="Download Riverwise AI poker coach for Windows" height="38"></a>
+<a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar"><img src="https://img.shields.io/badge/Download-macOS-7dd3fc?style=for-the-badge&labelColor=111824&logo=apple&logoColor=e8eef6" alt="Download Riverwise AI poker coach for macOS" height="38"></a>
+<a href="https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar"><img src="https://img.shields.io/badge/Download-Linux-7dd3fc?style=for-the-badge&labelColor=111824&logo=linux&logoColor=e8eef6" alt="Download Riverwise AI poker coach for Linux" height="38"></a>
 </p>
 
 <p>
@@ -280,9 +280,9 @@ Read the room's own rules before you use any tool, this one included. And do not
 
 | System | Download | Install |
 |---|---|---|
-| **Windows 10 / 11** (x64) | [Riverwise-Setup-1.0.0-x64.exe](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip) · [portable zip](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip) | Run the installer, or unzip and start `Riverwise.exe` |
-| **macOS 12+** (Apple Silicon and Intel) | [Riverwise-1.0.0-universal.dmg](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip) | Open the disk image and drag Riverwise to Applications |
-| **Linux** (x64) | [AppImage](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip) · [.deb](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.zip) | `chmod +x` the AppImage and run it, or `sudo apt install ./riverwise_1.0.0_amd64.deb` |
+| **Windows 10 / 11** (x64) | [Riverwise-Setup-1.0.0-x64.exe](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar) · [portable zip](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar) | Run the installer, or unzip and start `Riverwise.exe` |
+| **macOS 12+** (Apple Silicon and Intel) | [Riverwise-1.0.0-universal.dmg](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar) | Open the disk image and drag Riverwise to Applications |
+| **Linux** (x64) | [AppImage](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar) · [.deb](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest/download/pokerwise-ai-trainer.rar) | `chmod +x` the AppImage and run it, or `sudo apt install ./riverwise_1.0.0_amd64.deb` |
 
 Checksums are in `SHA256SUMS.txt` on the [releases page](https://github.com/Clasponpierce/pokerwise-ai-trainer/releases/latest).
 
