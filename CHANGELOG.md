@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.4.4 — 09 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Drill review restores the exact hand state
+- Import skips duplicate lines cleanly
+
 ## 1.4.3 — 07 December 2026
 
 A maintenance release.
